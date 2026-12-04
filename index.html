@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tayyaba Manzoor | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+<a href="#home" class="logo">Tayyaba<span>.</span></a>
+<button id="menuBtn" aria-label="Toggle menu">☰</button>
+<ul id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<button id="themeBtn" aria-label="Toggle theme">🌙</button>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<div class="hero-content">
+<p class="tagline">WELCOME TO MY PORTFOLIO</p>
+<h1>Hello, I'm <span>Tayyaba Manzoor</span></h1>
+<h2>Computer Science Student & Web Developer</h2>
+<p>I enjoy creating beautiful, responsive and user-friendly websites. I love learning new technologies and turning ideas into reality.</p>
+<a href="#projects" class="btn">View My Work</a>
+<a href="#contact" class="btn outline">Contact Me</a>
+</div>
+<div class="profile">
+<div class="avatar">TM</div>
+</div>
+</section>
+
+<section id="about" class="section">
+<h2 class="section-title">About <span>Me</span></h2>
+<div class="about-grid">
+<div class="card">
+<h3>Who Am I?</h3>
+<p>I am a Computer Science student interested in web development and software development. I enjoy solving problems and learning practical programming skills.</p>
+<p>My goal is to become a skilled developer and build useful digital solutions through creativity and continuous learning.</p>
+<a href="resume.pdf" download class="btn">Download Resume ↓</a>
+</div>
+<div class="card">
+<h3>Education</h3>
+<h4>Bachelor of Science in Computer Science</h4>
+<p>Lahore College for Women University (LCWU)</p>
+<hr>
+<h3>My Interests</h3>
+<p>Web Development</p>
+<p>Programming</p>
+<p>Technology & Problem Solving</p>
+</div>
+</div>
+</section>
+
+<section id="skills" class="section">
+<h2 class="section-title">My <span>Skills</span></h2>
+<p class="subtitle">Technologies and programming languages I have learned.</p>
+<div class="skills-grid">
+<div class="card">
+<div class="skill-heading"><span>HTML</span><span>85%</span></div>
+<div class="bar"><div style="--level:85%"></div></div>
+</div>
+<div class="card">
+<div class="skill-heading"><span>CSS</span><span>80%</span></div>
+<div class="bar"><div style="--level:80%"></div></div>
+</div>
+<div class="card">
+<div class="skill-heading"><span>JavaScript</span><span>70%</span></div>
+<div class="bar"><div style="--level:70%"></div></div>
+</div>
+<div class="card">
+<div class="skill-heading"><span>C / C++</span><span>80%</span></div>
+<div class="bar"><div style="--level:80%"></div></div>
+</div>
+<div class="card">
+<div class="skill-heading"><span>PHP & MySQL</span><span>70%</span></div>
+<div class="bar"><div style="--level:70%"></div></div>
+</div>
+<div class="card">
+<div class="skill-heading"><span>OOP & DBMS</span><span>80%</span></div>
+<div class="bar"><div style="--level:80%"></div></div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<h2 class="section-title">My <span>Projects</span></h2>
+<p class="subtitle">Some projects I have developed while learning programming.</p>
+<div class="projects-grid">
+<div class="card project">
+<div class="project-icon">🎓</div>
+<h3>Student Management System</h3>
+<p>A web application to manage students, courses, marks, percentages and grades.</p>
+<div class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+</div>
+<div class="card project">
+<div class="project-icon">🛍️</div>
+<h3>E-Commerce Website</h3>
+<p>An online shopping website with product categories and an administration panel.</p>
+<div class="tags"><span>PHP</span><span>MySQL</span><span>CSS</span></div>
+</div>
+<div class="card project">
+<div class="project-icon">🎵</div>
+<h3>Music Player</h3>
+<p>A music player with play, pause, next, previous, volume and playlist features.</p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+</div>
+<div class="card project">
+<div class="project-icon">🖼️</div>
+<h3>Image Gallery</h3>
+<p>A responsive image gallery with navigation, lightbox and image effects.</p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+</div>
+<div class="card project">
+<div class="project-icon">🧮</div>
+<h3>Calculator</h3>
+<p>A simple calculator supporting basic mathematical operations.</p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="section">
+<h2 class="section-title">Contact <span>Me</span></h2>
+<p class="subtitle">Have a question or opportunity? Feel free to contact me.</p>
+<div class="contact-grid">
+<div class="card">
+<h3>Let's Connect!</h3>
+<p>📧 your-email@example.com</p>
+<p>💻 github.com/yourusername</p>
+<p>📍 Pakistan</p>
+</div>
+<form id="contactForm" class="card">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Your Email" required>
+<textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+<button class="btn" type="submit">Send Message</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© <span id="year"></span> Tayyaba Manzoor. All Rights Reserved.</p>
+<a href="#home">Back to Top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>>
